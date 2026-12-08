@@ -1,0 +1,26 @@
+# 致謝 / Acknowledgements
+
+拍板由林宏達發起並維護。感謝上游開發者、模型發布者、研究來源與協作者。以下按實際使用方式署名，引用僅表示致謝與來源追溯。各權利人保有其著作權及條款。拍板原創程式採 GPL-3.0-only，舊版署名及授權見 THIRD_PARTY_LICENSES/historical/。
+
+> We credit upstream work according to how Clapperboard uses it. Copyright and license terms remain with their respective holders.
+
+| 分類 | 來源與使用方式 |
+| --- | --- |
+| 歷史程式改作 | 感謝 comfyui-auto-drama 貢獻者與 joshua1688 的 ComfyUI-StoryboardEditor。兩者的 MIT 原文、改作範圍和發行版本分載於 THIRD_PARTY_LICENSES。 |
+| 外部軟體與服務 | 感謝 Python／PSF、Blender、FFmpeg、ComfyUI、Basalt、three.js 及其依賴的開發者。由使用者另行安裝或啟用。各軟體和服務依自身條款。 |
+| 模型與素材 | 感謝用於本機測試和製片路徑的模型開發者、權重發布者及素材作者。權重與外部素材依上游條款另行取得。Studio 的選配本機圖像獨立於發行包，來源與審閱狀態逐檔記錄。 |
+| 研究與工程啟發 | 感謝 PicoTrex、ZeroLu、收斂矩陣所列的 16 個來源與 Mosael。提示詞文獻有本機引用，收斂案例提供設計啟發。受眾研究按 R01–R60 引用。 |
+| 第一方沿革 | LS5 是林宏達的前作。拍板沿用已記錄的供應鏈守門規則。已測製片路徑有獨立性收據。 |
+| AI 協作 | Antigravity 協助藝術與 Studio 設計指導，以及本次文件草擬。部分藝術準則已存入 art-lesson。Codex 和 Claude 的協作可由 Git 與專案紀錄查證。 |
+
+感謝 Sfumato AI 的 Tela v0.4.11、Comfy-Org 的 ComfyUI v0.45.0，以及 MiniMax 和權重轉換與發布者。兩套引擎皆可由使用者同意後選配安裝，引擎與模型權重皆獨立於拍板發行包，各依其授權。
+
+感謝 ByteDance Seed 的 SeedVR2、`kopper` 的 RelayVSR、Black Forest Labs 的 FLUX 3 Image Klein、Qwen 團隊的 Qwen-Image-2.1 Turbo、Lightricks 的 LTX-2.5、Stability AI 的 Stable Audio 3 Small SFX、Google 的 T5Gemma、ZhengPeng7 的 BiRefNet，以及 Tencent Hunyuan 的 HunyuanVideo-Foley XL。感謝 Comfy Org 的權重轉檔、`phazei` 提供 Foley 節點、Vladimir Iashin 與貢獻者的 Synchformer、Google 的 SigLIP 2 及 LAION 的 CLAP。這些權重由使用者另行取得，Qwen-Image-2.1 Turbo 在拍板中限明確同意的非商用用途。各權重授權及未決事項見 [模型來源表](THIRD_PARTY_LICENSES/models.md#optional-resolver-weights-in-320)。
+
+持久劇場的設計參考包括 Bazel Skyframe、OpenTimelineIO、OpenUSD、Graphiti、GraphRAG、LightRAG、RAPTOR、Fast Downward、TOON 與 LLMLingua。來源與各自授權見 THIRD_PARTY_LICENSES/research.md。
+
+三維素材生命週期參考 EL4CTEO 與 arjun988 所維護的兩套 blender-skills 工作流。固定版本與 MIT 授權見 THIRD_PARTY_LICENSES/research.md。
+
+H3 音畫工作流參考 MiniMax 與 Comfy-Org 的官方範本，以及 YixuAn-13 的模式整合、hu675522 的雙引擎介面、JGRFW 的尾幀接續。感謝 fuyi25 的 H3-Tiny FewStep 節點、T8mars 的 Block Cache、LBH-123-AI 的潛空間放大權重及 kijai 的 ComfyUI 原生支援。固定版本與授權見 THIRD_PARTY_LICENSES/code.md、models.md。
+
+詳細署名、來源網址、固定版本與條款見 THIRD_PARTY_LICENSES/README.md。實際 Git 作者見 CONTRIBUTORS。

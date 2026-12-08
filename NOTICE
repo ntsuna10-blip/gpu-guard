@@ -1,0 +1,52 @@
+Clapperboard (拍板) — license status and historic source offer
+
+Current original software: GPL-3.0-only, Copyright © 2026 林宏達.
+The original software in the withdrawn public release used the same grant.
+Recipients retain the rights granted to copies already conveyed. The
+historical MIT grant through v2.0.2 remains in force for the material
+it covered.
+
+The archived public main at 8ebd732b128f07b3b804e2ef8eb66c73199ebc8d
+is the source for the original license, notices, attribution, source
+offer and third-party inventory in THIRD_PARTY_LICENSES/historical/.
+The withdrawal record is runs/public-withdrawal/receipt.json.
+
+The 2.1.x packages conveyed FFmpeg binaries under the archived written
+offer. The distributor's commitment remains in force until at least
+November 2029, and for at least three years from each conveyance as
+specified in the offer. The FFmpeg Corresponding Source archive is in
+runs/public-withdrawal/source-offer/. Use the maintainer contact and the
+package build ID described in the original offer at
+THIRD_PARTY_LICENSES/historical/SOURCE-OFFER.md. Keep the exact build
+and packaging evidence, source and applicable upstream notices with
+the historic release records.
+
+Release classification
+======================
+BUNDLED: original core software, its first-party reference documentation
+and test code, and archived license/attribution records. The historical
+records document their own scope. Current release packages carry the GPL
+text, copyright, notices, and provenance. The historical MIT adaptations
+(comfyui-auto-drama and ComfyUI-StoryboardEditor) are recorded as historical
+bundled code in the applicable archives.
+
+EXTERNAL: Python, setuptools and other separately provisioned Python
+distributions, Blender, FFmpeg, ComfyUI, the Krea2Edit node, Basalt and CUDA,
+three.js, Chrome, TripoSR and TripoSG runtimes, cloud services and agent CLIs.
+EXTERNAL: Qwen4 and supporting encoders/VAEs, Krea 2 Turbo, Krea 2 Identity
+Edit V2, FLUX.2 Klein and the separately sourced FLUX.2 VAE, Wan, DA3,
+ACE-Step, Stable Audio/T5Gemma, TripoSR, TripoSG, BiRefNet, Real-ESRGAN,
+HunyuanVideo-Foley XL, and the unadopted MiniMax H3 candidate.
+EXTERNAL: the four optional Studio images, private production materials,
+third-party skies, terrain and fonts, and original prompt caches. Users
+obtain external items separately and use them under their own terms.
+Restricted and unresolved items are excluded from release packages.
+
+INSPIRATION: the 16 convergence references, Mosael, audience and art
+research, and the LS5 supply-chain rule. Credits identify the recorded
+scope. See THIRD_PARTY_LICENSES/README.md for each item's evidence.
+
+The backed-up v2.4.3 and v2.4.4 core archives are separate from those
+2.1.x packages. They omit the GPL text and the MIT notice identified
+in the archived source. Restoring the notices in this checkout leaves
+the archived ZIPs intact. See THIRD_PARTY_LICENSES/README.md for details.

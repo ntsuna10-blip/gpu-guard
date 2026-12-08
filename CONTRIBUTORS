@@ -1,0 +1,25 @@
+# Contributors
+
+## Founder and maintainer
+
+林宏達 (Lin Hong-Da). The current Git history records the author name
+`ntsun`. The archived public history also records `林宏達` and
+`ntsuna10-blip`. The archived attribution and contributor policy are
+preserved in THIRD_PARTY_LICENSES/historical/. The current original software is GPL-3.0-only.
+
+## Recorded AI-assisted contributions
+
+- **Codex (OpenAI)** — author label `Codex` on implementation and verification
+  commits, including `2dd7ccd` (art review criteria and context integration).
+- **Claude (Anthropic)** — author label `Claude` on recorded coordination and
+  documentation commits. See `git log --author=Claude`.
+- **Antigravity (Google)** — documented assistance on artistic and Studio
+  direction. The local evidence includes
+  `runs/studio-design/ART_DIRECTION.md` and the subsequent Studio work.
+  See ACKNOWLEDGEMENTS for the documented role in this revision.
+
+The labels document roles and recorded attribution. Rights remain with
+their respective holders. For the author list use `git shortlog -sne HEAD`
+and the equivalent command in the archived mirror. Upstream developers,
+research authors and designers are credited by source in
+THIRD_PARTY_LICENSES/README.md.
